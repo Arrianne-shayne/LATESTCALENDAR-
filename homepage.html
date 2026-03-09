@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calendar 2026</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400  ;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+font-family: 'Quicksand', sans-serif;
+    
+text-align: center;
+    
+    min-height: 100vh;
+    
+background: linear-gradient(135deg, #1a0b1a 0%, #2d1b2d 25%, #1f0f2e 50%, #2a1525 75%, #1a0b15 100%);
+    
+background-size: 400% 400%;
+    
+    animation: gradientShift 15s ease infinite;
+    
+position: relative;
+    
+    overflow-x: hidden;
+    
+color: #ffb6c1;
+}   
+
+.header-title {
+    color: #ff1493;
+    text-shadow: 
+     0 0 10px #ff1493,
+0 0 20px #ff1493,
+            0 0 30px #ff69b4;
+    padding: 20px 40px;
+
+    margin-top: 40px;
+  
+    font-size: 24px;  font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    
+    letter-spacing: 3px; text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+}
+
+h1 {
+    color: #ff1493;
+    text-shadow: 
+        0 0 10px #ff1493,
+        0 0 20px #ff1493,
+        0 0 30px #ff69b4,
+        3px 3px 0px #4a0e2e;
+    display: inline-block;
+    padding: 10px 40px 20px;
+    margin-top: 0;font-size: 52px;
+    font-family: 'Pacifico', cursive;
+    
+    font-weight: normal;
+    letter-spacing: 2px;position: relative;
+    filter: drop-shadow(0 4px 6px rgba(255, 20, 147, 0.4));
+}
+
+p {
+    font-weight: 600;
+    font-style: italic; color: #db7093;
+    
+    font-size: 20px;
+    margin: 20px 0 30px;text-shadow: 0 0 10px rgba(219, 112, 147, 0.5);
+    position: relative;display: inline-block;
+}
+
+p::before, p::after {
+    content: '♡';
+    color: #ff1493;
+    margin: 0 10px;
+    font-size: 18px;
+    text-shadow: 0 0 10px #ff1493;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 70%;
+    max-width: 800px;
+    margin: 0 auto 50px;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+    padding: 20px;
+    background: linear-gradient(145deg, #2d1525, #3d1f30);
+    
+    color: #ffb6c1;
+    font-weight: 700;font-size: 18px;border-radius: 20px;
+    display: block; position: relative; overflow: hidden; border: 2px solid #ff1493;
+    box-shadow: 
+        0 6px 0 #4a0e2e,
+        0 8px 20px rgba(255, 20, 147, 0.4),
+        inset 0 2px 0 rgba(255, 255, 255, 0.1),
+        0 0 15px rgba(255, 20, 147, 0.2);
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);text-shadow: 0 0 5px rgba(255, 20, 147, 0.5);
+    letter-spacing: 1px;font-family: 'Quicksand', sans-serif;
+}
+
+a::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 20, 147, 0.3) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+a:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 
+        0 9px 0 #4a0e2e,
+        0 12px 25px rgba(255, 20, 147, 0.6),
+        inset 0 2px 0 rgba(255, 255, 255, 0.2),
+        0 0 25px rgba(255, 20, 147, 0.4);
+    background: linear-gradient(145deg, #3d1f30, #4a2538);
+    color: #fff;
+    border-color: #ff69b4;
+}
+
+a:hover::before {
+    opacity: 1;
+}
+
+a:active {
+    transform: translateY(3px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+.footer {
+    margin-top: 30px;
+    padding: 20px; color: #ff69b4;
+    font-size: 14px; font-weight: 600;
+    letter-spacing: 1px;text-shadow: 0 0 10px rgba(255, 20, 147, 0.5);
+    border-top: 1px solid rgba(255, 20, 147, 0.3); display: inline-block;
+ margin-bottom: 40px;
+}
+</style>
+</head>
+<body>
+<h1>CALENDAR 2026</h1>
+
+<div class="container">
+
+<a href="january.html">January</a>
+<a href="february.html">February</a>
+<a href="march.html">March</a>
+
+<a href="april.html">April</a>
+<a href="may.html">May</a>
+<a href="june.html">June</a>
+
+<a href="july.html">July</a>
+<a href="august.html">August</a>
+<a href="september.html">September</a>
+
+<a href="october.html">October</a>
+<a href="november.html">November</a>
+<a href="december.html">December</a>
+
+</div>
+
+<div class="footer">
+    COMPUTER FUNDAMENTALS AND PROGRAMMING<br>
+    <br>
+    Powered by: ARRIANNE SHAYNE S. ALARCON<br>
+    of BSIE - 2A
+</div>
+
+</body>
+</html>
